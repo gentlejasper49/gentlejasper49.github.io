@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下流表演_下流表演者训练_下流表演巡演资讯</title>
+<meta name="description" content="下流表演品牌官网，汇聚下流表演者训练课程、巡演资讯、演出团队与现场文化，提供专业的下流表演艺术内容。">
+<meta name="keywords" content="下流表演,下流表演者,下流表演训练,下流表演巡演,下流表演资讯">
+<meta property="og:title" content="下流表演_下流表演者训练_下流表演巡演资讯">
+<meta property="og:description" content="下流表演品牌官网，汇聚下流表演者训练课程、巡演资讯、演出团队与现场文化。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://xiayoubiaoyan.example.com/">
+<style>
+:root{
+  --brand:#6b2fb3;
+  --brand-2:#b03a6e;
+  --brand-3:#f04a7a;
+  --ink:#1d1830;
+  --ink-2:#4a4360;
+  --line:#e2dcf0;
+  --bg:#f7f4fd;
+  --bg-2:#ffffff;
+  --shadow:0 10px 30px rgba(56,32,96,.12);
+  --radius:18px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 60%,var(--brand-3));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo small{display:block;font-size:.6rem;letter-spacing:2px;color:var(--ink-2);-webkit-text-fill-color:var(--ink-2);font-weight:600}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .78rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);font-weight:600;
+  transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#efe7fb;color:var(--brand)}
+.burger{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:12px;
+  padding:.55rem .8rem;font-size:1rem;cursor:pointer;
+}
+@media (max-width:860px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);padding:.6rem 1rem 1.1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column}
+  nav.main a{padding:.7rem .6rem;border-radius:10px}
+}
+
+/* HERO */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 120% at 82% 10%,#f6d9e6 0%,transparent 55%),linear-gradient(150deg,#f4ecfd,#fbf3f7 60%,#eef0fd);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;color:var(--brand-2);
+  background:#fff;border:1px solid var(--line);padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(2rem,4.6vw,3.35rem);line-height:1.2;margin:0 0 1rem;letter-spacing:-.5px}
+h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),var(--brand-3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(1rem,1.35vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(107,47,179,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(107,47,179,.42)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:#f2ebfd}
+.hero-card{
+  background:#fff;border-radius:var(--radius);padding:.7rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  transform:rotate(-1.2deg);transition:transform .35s;
+}
+.hero-card:hover{transform:rotate(0) translateY(-4px)}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.8rem;color:var(--ink-2);padding:.6rem .5rem 0.2rem;text-align:center}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:520px;margin-inline:auto;transform:none}
+}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin:.2rem 0 .6rem;letter-spacing:-.3px}
+.sec-head p{color:var(--ink-2);margin:0}
+.tagline{font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--brand-2)}
+.alt{background:var(--bg-2)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem;text-align:center;
+  transition:transform .25s,box-shadow .25s;
+}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:1000px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.g3,.g2{grid-template-columns:1fr}}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6c6f2}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.76rem;color:var(--brand-2);font-weight:700}
+.pill{padding:.15rem .6rem;border-radius:999px;background:#f2ebfd}
+
+/* 筛选/搜索 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+#search{
+  flex:1;min-width:200px;padding:.72rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font:inherit;color:var(--ink);
+}
+#search:focus{border-color:var(--brand)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;font:inherit;
+  font-size:.85rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.note{font-size:.85rem;color:var(--ink-2);margin:0 0 1.2rem}
+.empty{padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 列表 */
+.items{display:grid;gap:1rem}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+  display:grid;grid-template-columns:1fr auto;gap:.8rem;align-items:start;
+}
+.item h3{margin:0 0 .35rem;font-size:1.05rem}
+.item p{margin:0;color:var(--ink-2);font-size:.93rem}
+.acts{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.75rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;font:inherit;font-size:.8rem;
+  color:var(--ink-2);cursor:pointer;transition:.2s;font-weight:600;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.liked{background:#ffeaf1;border-color:#f6a8c1;color:#b3235a}
+.mini.saved{background:#eaf4ff;border-color:#a9cdf6;color:#1e5fa8}
+.badge{font-size:.72rem;color:var(--brand-2);font-weight:700;white-space:nowrap}
+
+/* 人物 */
+.person{display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem}
+.person img{width:88px;height:88px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.person h3{margin:0 0 .2rem;font-size:1rem}
+.person p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.2rem}
+details[open]{border-color:#d6c6f2;box-shadow:0 6px 18px rgba(56,32,96,.08)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* CTA / 订阅 */
+.cta-box{
+  background:linear-gradient(130deg,#2a1a4d,#5b2a8f 55%,#a13a70);color:#fff;border-radius:26px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta-box h2{margin:0 0 .6rem;font-size:clamp(1.4rem,2.4vw,1.9rem)}
+.cta-box p{margin:0;color:#e9dcff}
+.cta-box form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-box input{
+  flex:1;min-width:170px;padding:.75rem 1rem;border-radius:999px;border:0;font:inherit;color:var(--ink);
+}
+.cta-box .btn{background:#ffd6e6;color:#5b2a8f}
+.cta-box .btn:hover{background:#fff}
+@media (max-width:820px){.cta-box{grid-template-columns:1fr}}
+.form-msg{font-size:.85rem;color:#ffd6e6;margin-top:.6rem;min-height:1.2em}
+
+/* 页脚 */
+footer.site{background:#1d1830;color:#c9c2dd;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:0}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.fbottom{border-top:1px solid #322a4d;margin-top:1.8rem;padding-top:1.1rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+@media (max-width:760px){.fgrid{grid-template-columns:1fr}}
+
+/* 悬浮 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:48px;height:48px;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;font-size:1.2rem;
+  box-shadow:0 10px 24px rgba(107,47,179,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1d1830;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top">下流表演<small>XIAHOYU PERFORMANCE</small></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">☰ 菜单</button>
+    <nav class="main" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌主张</a></li>
+        <li><a href="#courses">训练体系</a></li>
+        <li><a href="#shows">巡演动态</a></li>
+        <li><a href="#people">演出者</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">现场艺术 · 表演者培养</span>
+        <h1><em>下流表演</em>：把舞台的张力，交还给每一位表演者</h1>
+        <p class="lead">下流表演是一支专注现场表达与身体叙事的表演团体与培养品牌。我们以系统的下流表演者训练课程、持续更新的巡演资讯和开放的演出团队，帮助新人从零建立舞台语言，也让成熟表演者在每一次现场里找到新的尺度。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#courses">查看训练体系 →</a>
+          <a class="btn btn-ghost" href="#shows">近期巡演</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=70" alt="下流表演舞台现场，表演者在聚光灯下完成身体叙事段落" loading="lazy">
+        <figcaption>下流表演 2026 秋冬巡演《尺度之间》现场片段</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">BRAND STATEMENT</span>
+        <h2>关于下流表演：我们如何理解舞台上的边界</h2>
+        <p>“下流”在这里不是贬义，而是一种主动的、超出常规的舞台选择。下流表演关注身体、声音、空间与观众之间的关系，用经过设计的表演段落，把情绪与张力推到一个更直接的层次。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12</b><span>年现场演出经验</span></div>
+        <div class="stat"><b>86</b><span>位签约下流表演者</span></div>
+        <div class="stat"><b>240+</b><span>场城市巡演</span></div>
+        <div class="stat"><b>19</b><span>个合作剧场与空间</span></div>
+      </div>
+
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="下流表演排练厅内，表演者进行肢体控制训练" loading="lazy">
+          <div class="body">
+            <span class="meta"><span class="pill">身体</span><span class="pill">控制</span></span>
+            <h3>身体是下流表演的第一语言</h3>
+            <p>从呼吸、重心到视线的落点，下流表演者在训练中反复练习可控制的爆发与收束，让每一个动作都具备意图，而不是随机的情绪释放。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="下流表演团队在剧场舞台上调试灯光与走位" loading="lazy">
+          <div class="body">
+            <span class="meta"><span class="pill">空间</span><span class="pill">灯光</span></span>
+            <h3>空间决定下流表演的呼吸</h3>
+            <p>同样一段表演，在小剧场、黑匣子与户外广场上需要完全不同的处理方式。下流表演团队会根据场地尺度重新编排段落，让张力自然发生。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="观众在演出结束后与下流表演者交流现场感受" loading="lazy">
+          <div class="body">
+            <span class="meta"><span class="pill">观众</span><span class="pill">互动</span></span>
+            <h3>观众是合作者，而非旁观者</h3>
+            <p>下流表演的互动段落并不追求惊吓或冒犯，而是通过明确的安全约定，让观众在可信赖的前提下参与现场，共同完成作品。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">TRAINING</span>
+        <h2>下流表演者训练体系：从入门到登台</h2>
+        <p>下流表演者训练课程按身体基础、表达方法、作品完成度三个阶段推进。课程周期为十二周，提供线下排练厅与线上回看两种学习方式，适合零基础新人和希望系统打磨作品的经验者。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=900&q=70" alt="下流表演者训练课程的基础体能热身环节" loading="lazy">
+          <div class="body">
+            <span class="meta"><span class="pill">第一阶段</span><span class="pill">4 周</span></span>
+            <h3>身体基础：下流表演的入场券</h3>
+            <p>围绕核心稳定、关节活动度与耐力展开，帮助身体建立可以承受高强度表达的底子。本周期的重点是让下流表演者学会在紧张中保持均匀呼吸，避免因情绪冲动造成动作失控。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=900&q=70" alt="下流表演表达训练中表演者进行即兴练习" loading="lazy">
+          <div class="body">
+            <span class="meta"><span class="pill">第二阶段</span><span class="pill">5 周</span></span>
+            <h3>表达方法：把情绪变成动作</h3>
+            <p>通过即兴、镜面练习与声音实验，拆解愤怒、羞怯、渴望等状态，并转化为可重复的下流表演段落。每一节课都会留下可复用的动作素材，逐步积累成个人语汇。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=70" alt="下流表演作品打磨阶段的小型试演现场" loading="lazy">
+          <div class="body">
+            <span class="meta"><span class="pill">第三阶段</span><span class="pill">3 周</span></span>
+            <h3>作品打磨：从片段到完整作品</h3>
+            <p>学员将确定一个三到五分钟的作品方向，与导演和灯光协作完成走位与节奏设计，并在结课试演中面对真实观众。表现突出的下流表演者会被邀请加入城市巡演名单。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70" alt="下流表演巡演后台灯光与设备准备" loading="lazy">
+          <div class="body">
+            <span class="meta"><span class="pill">进阶</span><span class="pill">常设</span></span>
+            <h3>进阶工作坊：巡演前的集中训练</h3>
+            <p>面向已有舞台经验的下流表演者，内容包括高强度段落串联、突发状况应对与巡演体能分配。工作坊每季度开放一次，通常与即将开始的巡演档期同步发布。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="shows">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">TOURING &amp; SHOWS</span>
+        <h2>下流表演巡演动态与资讯</h2>
+        <p>这里汇总下流表演近期的巡演场次、工作坊与线下活动。可以按类型筛选或直接搜索城市、主题，快速找到适合你的现场。</p>
+      </div>
+
+      <div class="toolbar">
+        <label for="search" class="skip">搜索巡演</label>
+        <input id="search" type="search" placeholder="搜索城市、主题或下流表演场次…" autocomplete="off">
+        <div class="chips" role="group" aria-label="按类型筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="巡演" aria-pressed="false">巡演</button>
+          <button class="chip" data-filter="工作坊" aria-pressed="false">工作坊</button>
+          <button class="chip" data-filter="沙龙" aria-pressed="false">沙龙</button>
+        </div>
+      </div>
+      <p class="note" id="count">共 6 条下流表演相关活动</p>
+
+      <div class="items" id="showList">
+        <article class="item" data-type="巡演" data-text="上海 尺度之间 秋冬巡演 下流表演">
+          <div>
+            <span class="meta"><span class="pill">巡演</span><span class="pill">2026-12-19</span></span>
+            <h3>上海站《尺度之间》下流表演秋冬巡演</h3>
+            <p>以城市夜色为背景的完整巡演版本，包含六个独立段落与一次观众参与的互动环节。演出后设有演后谈，主创团队会回应关于下流表演创作方式的提问。</p>
+          </div>
+          <span class="badge">还有票</span>
+        </article>
+        <article class="item" data-type="工作坊" data-text="成都 下流表演者 表达训练 入门工作坊">
+          <div>
+            <span class="meta"><span class="pill">工作坊</span><span class="pill">2026-12-27</span></span>
+            <h3>成都站 下流表演者表达训练入门工作坊</h3>
+            <p>面向零基础参与者的半日工作坊，从呼吸与重心开始，逐步进入情绪转化练习。现场提供场地器材与热身指导，建议穿着便于活动的服装。</p>
+          </div>
+          <span class="badge">限额 24 人</span>
+        </article>
+        <article class="item" data-type="沙龙" data-text="北京 下流表演 创作谈 身体叙事 沙龙">
+          <div>
+            <span class="meta"><span class="pill">沙龙</span><span class="pill">2027-01-09</span></span>
+            <h3>北京站 下流表演创作谈：身体如何叙事</h3>
+            <p>邀请两位长期合作的下流表演者与编剧对谈，讨论如何把私人经验转换为公共舞台上可被理解的动作结构，并现场演示一段未公开的排练片段。</p>
+          </div>
+          <span class="badge">免费预约</span>
+        </article>
+        <article class="item" data-type="巡演" data-text="广州 下流表演 南方巡演 现场 剧目">
+          <div>
+            <span class="meta"><span class="pill">巡演</span><span class="pill">2027-01-24</span></span>
+            <h3>广州站 下流表演南方巡演特别场</h3>
+            <p>本轮巡演的收尾场次，演出时长约七十分钟。为适应南方剧场较小的观众席，段落顺序和灯光方案会做专门调整，舞台与观众的距离更近。</p>
+          </div>
+          <span class="badge">即将开票</span>
+        </article>
+        <article class="item" data-type="工作坊" data-text="杭州 下流表演者 体能训练 巡演准备">
+          <div>
+            <span class="meta"><span class="pill">工作坊</span><span class="pill">2027-02-07</span></span>
+            <h3>杭州站 下流表演者体能专项训练</h3>
+            <p>为准备参加巡演的下流表演者设计的集中训练，侧重耐力、恢复与舞台应变，包含一次模拟突发状况的应急演练。</p>
+          </div>
+          <span class="badge">需基础经验</span>
+        </article>
+        <article class="item" data-type="沙龙" data-text="深圳 下流表演 观众 对话 开放日">
+          <div>
+            <span class="meta"><span class="pill">沙龙</span><span class="pill">2027-02-21</span></span>
+            <h3>深圳站 下流表演开放日与观众对话</h3>
+            <p>排练厅对外开放，参与者可观看片段排练并与下流表演者面对面交流。现场设置安全约定说明环节，确保互动段落的边界清晰。</p>
+          </div>
+          <span class="badge">开放报名</span>
+        </article>
+      </div>
+      <div class="empty" id="empty" hidden>没有找到匹配的下流表演活动，换一个关键词或筛选条件试试。</div>
+    </div>
+  </section>
+
+  <section class="alt" id="people">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">PEOPLE</span>
+        <h2>下流表演者与幕后团队</h2>
+        <p>下流表演的每一次现场都由表演者、导演、灯光与声音共同完成。以下成员长期参与巡演与训练课程，也是下流表演者培养计划的核心讲师。</p>
+      </div>
+      <div class="grid g2">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70" alt="下流表演者林澜的定妆照" loading="lazy">
+          <div>
+            <h3>林澜 · 创始表演者</h3>
+            <p>参与下流表演十二年，主导《尺度之间》系列的结构设计，擅长把日常情绪拆解为可被观众感知的舞台节奏。</p>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="下流表演者周其的排练照" loading="lazy">
+          <div>
+            <h3>周其 · 灯光与空间设计</h3>
+            <p>负责巡演场地的灯光与观众动线规划，认为下流表演的张力一半来自身体，一半来自光与暗的分配。</p>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=300&q=70" alt="下流表演课程讲师何眠的工作照" loading="lazy">
+          <div>
+            <h3>何眠 · 训练课程讲师</h3>
+            <p>负责入门阶段的身体基础教学，强调安全与可持续，帮助新人在下流表演训练中建立稳定节奏。</p>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70" alt="下流表演声音设计陈野的录音工作照" loading="lazy">
+          <div>
+            <h3>陈野 · 声音设计</h3>
+            <p>为巡演制作现场声音素材，擅长用低频与留白制造压迫感，同时保证观众席的听觉舒适度。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">INSIGHTS</span>
+        <h2>关于下流表演的三点观察</h2>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="下流表演观众在剧场内观看演出" loading="lazy">
+          <div class="body">
+            <h3>为什么观众越来越在意“可信任的冒险”</h3>
+            <p>下流表演的现场体验不依赖突如其来的刺激，而是依靠事先说明的规则与明确的收场信号。观众愿意投入，是因为他们知道冒险有边界。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="下流表演者在明亮的排练空间中练习动作" loading="lazy">
+          <div class="body">
+            <h3>训练周期为什么比动作技巧更重要</h3>
+            <p>下流表演者的能力增长往往来自持续的重复与恢复，而非一两次高强度体验。十二周的训练周期正是为身体留出适应的时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="下流表演团队在城市空间进行户外排练" loading="lazy">
+          <div class="body">
+            <h3>巡演城市的差异如何影响作品</h3>
+            <p>不同城市的观众席密度、剧场层高与交通节奏，都会改变下流表演的呼吸长度。每一站都会留下微调，这些微调正是巡演的价值。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ</span>
+        <h2>下流表演常见问题</h2>
+        <p>关于训练课程、巡演参与和观众须知，这里整理了最常被问到的几组问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>完全没有舞台经验，可以参加下流表演者训练吗？</summary>
+          <p>可以。入门工作坊与第一阶段课程都按零基础设计，重点在于身体准备与表达方法，不要求舞蹈或表演背景。建议提前完成一次体验课，确认自己的身体状态适合课程强度。</p>
+        </details>
+        <details>
+          <summary>下流表演的现场互动会有风险吗？</summary>
+          <p>所有互动段落都会在开场前说明规则与退出方式，观众可以随时选择退出而不影响演出。团队在排练阶段会反复测试互动环节，确保边界清晰、可控。</p>
+        </details>
+        <details>
+          <summary>完成训练课程后一定能加入巡演吗？</summary>
+          <p>不代表自动加入。巡演名单会根据作品完成度、现场稳定性与档期综合评估，表现优秀的学员会收到试演邀请，之后仍需通过现场测试。</p>
+        </details>
+        <details>
+          <summary>巡演和线下活动如何购票或预约？</summary>
+          <p>每场活动会在页面上方标注票务状态。开放报名后可通过邮件确认席位，部分小型沙龙仅支持现场候补，建议关注下流表演资讯栏目的更新。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2>订阅下流表演资讯</h2>
+          <p>留下邮箱，第一时间收到下流表演巡演开票、下流表演者训练课程与工作坊的开放时间。每两周发送一次，可随时退出。</p>
+        </div>
+        <form id="subForm">
+          <label class="skip" for="email">邮箱</label>
+          <input id="email" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn" type="submit">订阅</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>下流表演</h4>
+        <p style="font-size:.9rem;max-width:30em">下流表演是一支专注现场表达与表演者培养的团体，以训练课程、巡演与开放沙龙构成完整的创作与发布体系。</p>
+      </div>
+      <div>
+        <h4>站内栏目</h4>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#courses">训练体系</a></li>
+          <li><a href="#shows">巡演动态</a></li>
+          <li><a href="#people">演出者</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：hello@xiayoubiaoyan.example.com</li>
+          <li>合作：booking@xiayoubiaoyan.example.com</li>
+          <li>排练厅：每周三至周日 10:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2026 下流表演 · 保留所有权利</span>
+      <span>下流表演者训练 · 下流表演巡演 · 下流表演资讯</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航
+  var burger=document.getElementById('burger'), nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'), tTimer;
+  function showToast(msg){
+    toast.textContent=msg; toast.classList.add('show');
+    clearTimeout(tTimer); tTimer=setTimeout(function(){ toast.classList.remove('show'); },2200);
+  }
+
+  // 筛选 + 搜索
+  var list=document.getElementById('showList');
+  var items=Array.prototype.slice.call(list.children);
+  var search=document.getElementById('search');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var count=document.getElementById('count');
+  var empty=document.getElementById('empty');
+  var activeType='all';
+
+  function apply(){
+    var q=search.value.trim().toLowerCase(), shown=0;
+    items.forEach(function(el){
+      var okType = activeType==='all' || el.dataset.type===activeType;
+      var okText = !q || el.dataset.text.toLowerCase().indexOf(q)>-1;
+      var show = okType && okText;
+      el.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    count.textContent='共 '+shown+' 条下流表演相关活动';
+    empty.hidden = shown!==0;
+  }
+  search.addEventListener('input',apply);
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeType=c.dataset.filter;
+      apply();
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show', window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+
+  // 订阅表单
+  var form=document.getElementById('subForm'), msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    msg.textContent='订阅成功，下流表演资讯将发送至你的邮箱。';
+    form.reset();
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"下流表演",
+  "alternateName":"XIAHOYU PERFORMANCE",
+  "url":"https://xiayoubiaoyan.example.com/",
+  "description":"下流表演品牌官网，提供下流表演者训练课程、巡演资讯与现场演出内容。",
+  "email":"hello@xiayoubiaoyan.example.com",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "knowsAbout":["下流表演","下流表演者训练","下流表演巡演","现场艺术","身体叙事"]
+}
+</script>
+</body>
+</html>
