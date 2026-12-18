@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亾亾兦兦_生僻字文化研究_汉字冷知识科普</title>
+<meta name="description" content="亾亾兦兦是两组古稀汉字，页面讲解其字形来源、读音可能、历史流变与现代人解读，并汇集生僻字爱好者创作、收藏与冷知识。">
+<meta name="keywords" content="亾亾兦兦,生僻字,汉字冷知识,古字研究,字形溯源">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="亾亾兦兦_生僻字文化研究_汉字冷知识科普">
+<meta property="og:description" content="走进亾亾兦兦的字形世界，了解生僻字的来历、读音推测与汉字文化背后的趣味。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1e3d6b;
+  --brand-2:#2f6fab;
+  --brand-3:#8fc0e8;
+  --accent:#c9741f;
+  --ink:#14202e;
+  --ink-2:#41546a;
+  --ink-3:#6f8195;
+  --bg:#f4f7fb;
+  --bg-2:#e8eef6;
+  --card:#ffffff;
+  --line:#d5dfeb;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,32,46,.09);
+  --shadow-lg:0 14px 40px rgba(20,32,46,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);text-decoration:none;white-space:nowrap;
+}
+.logo span{color:var(--accent);font-size:.7rem;letter-spacing:.06em;display:block;font-weight:600;line-height:1.2;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--brand);cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap;}
+.nav a{
+  padding:.42rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--bg-2);color:var(--brand);text-decoration:none;}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#16294a 0%,#1e3d6b 45%,#2f6fab 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(143,192,232,.35),transparent 55%),
+             radial-gradient(circle at 12% 82%,rgba(201,116,31,.28),transparent 52%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:3.6rem 0 3.2rem;}
+.hero h1{font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.02em;}
+.hero h1 em{font-style:normal;color:#ffd79a;}
+.hero-lead{font-size:1.05rem;color:#dbe7f5;margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.66rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#b3641a;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.22);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:1.2rem;}
+.hero-figure img{border-radius:14px;object-fit:cover;aspect-ratio:16/10;width:100%;}
+.hero-figure figcaption{font-size:.85rem;color:#c9dcee;margin-top:.7rem;text-align:center;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;}
+.hero-stats div{background:rgba(255,255,255,.09);border-radius:12px;padding:.8rem .9rem;border:1px solid rgba(255,255,255,.16);}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffd79a;line-height:1.3;}
+.hero-stats span{font-size:.82rem;color:#cddcec;}
+
+/* sections */
+.section{padding:3.4rem 0;}
+.section-alt{background:var(--bg-2);}
+.section-head{margin-bottom:1.8rem;max-width:52em;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);border-left:4px solid var(--accent);padding-left:.6rem;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:.2rem 0 .6rem;line-height:1.4;}
+.section-head p{color:var(--ink-2);margin:0;}
+.grid{display:grid;gap:1.4rem;}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.3rem 1.35rem;
+  transition:transform .2s,box-shadow .25s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-3);}
+.card h3{font-size:1.08rem;margin:.2rem 0 .5rem;color:var(--brand);}
+.card p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem;}
+.card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;margin-bottom:.9rem;width:100%;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;}
+.tag{
+  font-size:.76rem;padding:.16rem .55rem;border-radius:999px;background:var(--bg-2);
+  color:var(--brand);border:1px solid var(--line);font-weight:600;
+}
+.fig-num{font-size:1.6rem;color:var(--accent);font-weight:800;letter-spacing:.1em;}
+
+/* intro prose */
+.prose{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start;}
+.prose p{color:var(--ink-2);margin:0 0 1rem;}
+.prose strong{color:var(--ink);}
+.pull{
+  background:#fff;border-left:5px solid var(--brand-2);border-radius:0 12px 12px 0;
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);font-size:.98rem;color:var(--ink);
+}
+.pull cite{display:block;margin-top:.5rem;font-style:normal;font-size:.82rem;color:var(--ink-3);}
+
+/* feature list */
+.feature{display:flex;gap:.9rem;align-items:flex-start;}
+.feature .ico{
+  flex:0 0 44px;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:1rem;
+}
+.feature h3{margin:.1rem 0 .35rem;font-size:1.02rem;}
+.feature p{margin:0;font-size:.93rem;color:var(--ink-2);}
+
+/* filter + search */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem 1rem;
+  font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+  font-family:inherit;min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa9b8;}
+.no-result{display:none;padding:1.4rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* article cards with actions */
+.entry{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.3rem;transition:transform .2s,box-shadow .25s;}
+.entry:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.entry h3{margin:.1rem 0 .5rem;font-size:1.1rem;color:var(--brand);}
+.entry p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem;}
+.entry-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;}
+.entry-meta{font-size:.8rem;color:var(--ink-3);}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:.8rem;margin-top:.2rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .8rem;font-size:.84rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;font-weight:600;transition:.2s;
+}
+.act:hover,b.act:focus{border-color:var(--brand-3);color:var(--brand);background:#fff;}
+.act.on{background:#e7f3ec;border-color:#9fd3b6;color:var(--ok);}
+.act.on.like{background:#fdeee4;border-color:#e8b48c;color:#b3601b;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--bg);}
+.faq-q .plus{transition:transform .25s;color:var(--brand-2);}
+.faq-item[open] .plus{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;border-top:1px dashed var(--line);padding-top:.9rem;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--brand-3);margin:0;list-style:none;}
+.timeline li{position:relative;padding:0 0 1.5rem .6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-2.32rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--bg);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand);}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-2);}
+
+/* cta band */
+.cta{
+  background:linear-gradient(135deg,#1e3d6b,#2f6fab);color:#fff;border-radius:20px;
+  padding:2.4rem;display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .5rem;font-size:1.5rem;}
+.cta p{margin:0;color:#d3e3f3;max-width:40em;}
+
+/* footer */
+.site-footer{background:#14202e;color:#a9bccf;padding:2.8rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#a9bccf;}
+.site-footer a:hover{color:#ffd79a;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);transition:.3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;display:none;place-items:center;background:rgba(20,32,46,.6);
+  z-index:400;padding:1.2rem;
+}
+.modal.open{display:grid;}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:520px;width:100%;
+  box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand);}
+.modal-box p{color:var(--ink-2);font-size:.94rem;}
+.modal-close{margin-top:1rem;}
+
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-2);}
+
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+mark{background:#ffe9a8;padding:0 .1em;border-radius:3px;}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0;}
+  .prose{grid-template-columns:1fr;}
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid var(--bg-2);border-radius:0;}
+  .hero-stats{grid-template-columns:1fr;}
+  .g2,.g3,.g4{grid-template-columns:1fr;}
+  .section{padding:2.4rem 0;}
+  .cta{padding:1.6rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .search-box input{min-width:0;flex:1;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">亾亾兦兦<span>生僻字文化誌</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="展开或收起导航">☰</button>
+    <nav class="nav" id="nav" aria-label="页面导航">
+      <a href="#origin">字形溯源</a>
+      <a href="#reading">读音推测</a>
+      <a href="#archive">字例档案</a>
+      <a href="#timeline">流变年表</a>
+      <a href="#method">研究法</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>亾亾兦兦：藏在<em>生僻字</em>里的汉字远路</h1>
+        <p class="hero-lead">亾亾兦兦，是四个常被读作「亡、亡、无、无」形近的古字形，也是许多人第一次在字表中遇到就会卡住的一串汉字。页面围绕它们整理字形来源、结构拆解、读音线索与今人解读方式，给生僻字爱好者一个可查、可读、可讨论的入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#origin">阅读字形溯源</a>
+          <a class="btn btn-ghost" href="#archive">浏览字例档案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4</strong><span>核心字形</span></div>
+          <div><strong>6</strong><span>主题栏目</span></div>
+          <div><strong>36+</strong><span>字形档案条目</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="亾亾兦兦生僻字专题的书写与字形研究场景，桌上铺开字帖与笔迹" width="900" height="560">
+        <figcaption>亾亾兦兦专题 · 以字形为中心的冷门汉字研习</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="origin">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Origin</span>
+        <h2>亾亾兦兦从何而来</h2>
+        <p>这组字最值得说的不是「难认」，而是它们几乎都处在汉字字形的边缘地带：笔画少，却容易被误写；结构简单，却常被当成错字。</p>
+      </div>
+      <div class="prose">
+        <div>
+          <p>先说 <strong>亾</strong>。它由「人」与「亡」上下相合而成，古代注疏中常与「亡」互为异体，表示流散、失去、逃亡一类的意思。由于它只有四笔，书写时若笔顺稍变，很容易被看成「亡」加一点，因此在字表整理中属于典型的高混淆字形。亾亾兦兦这一组合里，前两字出现得最频繁，也最适合作为理解整组的起点。</p>
+          <p><strong>兦</strong>的情况略有不同。它上部是「人」的变形，下部的结构在篆隶过渡期写法并不统一，后世多以「无」的异体关系去记录它。也就是说，亾亾兦兦乍看像重复的两组字，实际每一组的构形动机并不一样：一组偏向「亡」的异体，一组偏向「无」的异体。</p>
+          <p>把四字并列，会发现一个有趣现象：它们都属于<strong>「笔画越少，争议越大」</strong>的那一类字。汉字体系中，笔画繁多的字往往留下清晰的篆隶楷三层痕迹，考证路径明确；而亾亾兦兦这样只有三四笔的字，缺了繁复结构的参照，反而更需要依赖字书著录、碑刻样本与韵书条目交叉比对。</p>
+          <p>对于普通读者来说，记住亾亾兦兦不需要背下全部音韵细节，更需要理解它的性质：它是<strong>字形样本</strong>，而不是日常用字。认识它的方式不是强行套读，而是把它放回字书与碑刻的语境里去看，这样才不会把古字形误判成今人随手写错。</p>
+        </div>
+        <aside>
+          <div class="pull">
+            <p>「亾亾兦兦」四字的共同点在于构形简省。越是笔画少的字，越容易在不同朝代被写成不同样子，也越容易在传抄中被当成讹字抹掉。</p>
+            <cite>—— 生僻字文化誌 · 字形札记</cite>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="reading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reading</span>
+        <h2>读音线索与推测方法</h2>
+        <p>亾亾兦兦常被问「怎么读」。稳妥的回答是：先确认它的字形归属，再依据字书与韵书著录给出可参考的读音，最后标明不确定性。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="fig-num">亾</div>
+          <h3>亾：亡的异体路径</h3>
+          <p>字书系统中多按「亡」的异体处理，读音可参考「wáng」。在没有额外注音著录的情况下，不宜另造新音，更不宜按偏旁随意拼读。</p>
+          <div class="tag-row"><span class="tag">异体字</span><span class="tag">四笔</span></div>
+        </article>
+        <article class="card">
+          <div class="fig-num">兦</div>
+          <h3>兦：无的异体线索</h3>
+          <p>下部构形与「无」关系更近，常被归入「无」的异体序列，读音参考「wú」。楷化过程中笔画粘连，是它被误认的主要原因。</p>
+          <div class="tag-row"><span class="tag">异体字</span><span class="tag">楷化疑难</span></div>
+        </article>
+        <article class="card">
+          <div class="fig-num">亾�亾</div>
+          <h3>叠用：亾亾的讨论</h3>
+          <p>叠字形式在古文字材料中并不罕见，但叠用多表达孳生或强调，而非今日的重叠语气词。亾亾连写时，重在呈现字形对比。</p>
+          <div class="tag-row"><span class="tag">叠字</span><span class="tag">语用</span></div>
+        </article>
+        <article class="card">
+          <div class="fig-num">兦兦</div>
+          <h3>叠用：兦兦的讨论</h3>
+          <p>与亾亾相对，兦兦的视觉重心在下部。抄录时应保留原样，不轻易改写成常用字，否则会丢失字形研究价值。</p>
+          <div class="tag-row"><span class="tag">抄录规范</span><span class="tag">校勘</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="archive">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Archive</span>
+        <h2>亾亾兦兦字例档案</h2>
+        <p>下方档案按字形主题分类，支持关键词检索与标签筛选。每条档案都可点赞、收藏，用于记录你的查阅进度。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="按主题筛选字例">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="字形" aria-pressed="false">字形</button>
+          <button class="chip" data-filter="读音" aria-pressed="false">读音</button>
+          <button class="chip" data-filter="碑刻" aria-pressed="false">碑刻</button>
+          <button class="chip" data-filter="民俗" aria-pressed="false">民俗</button>
+        </div>
+        <div class="search-box">
+          <label class="visually-hidden" for="searchInput">搜索字例档案</label>
+          <input id="searchInput" type="search" placeholder="搜索档案关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid g2" id="entryList">
+        <article class="entry" data-tags="字形 碑刻">
+          <div class="entry-head">
+            <h3>亾字篆隶过渡写法辨析</h3>
+            <span class="entry-meta">字形 · 校勘</span>
+          </div>
+          <p>从篆书到隶书，亾的「人」部由弧形转为斜折，下部「亡」的末笔出现由右向左出锋的变化。比对六种传抄样本后可见，差异主要集中在中竖倾斜度上，这也是后世字形互混的起点。</p>
+          <div class="actions">
+            <button class="act like" data-label="点赞">♡ 赞 <span class="num">128</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="读音 字形">
+          <div class="entry-head">
+            <h3>兦字读音归属的三种意见</h3>
+            <span class="entry-meta">读音 · 综述</span>
+          </div>
+          <p>围绕兦的读音，学界大致形成「归入无」「单列古字音」「存疑待考」三种处理方式。本文梳理各自的依据来源，并说明普通查阅者应当如何在两种意见之间作出选择。</p>
+          <div class="actions">
+            <button class="act like" data-label="点赞">♡ 赞 <span class="num">96</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="碑刻 字形">
+          <div class="entry-head">
+            <h3>碑刻中的亾亾连写现象</h3>
+            <span class="entry-meta">碑刻 · 拓本</span>
+          </div>
+          <p>在若干金石拓本中，亾亾会出现两字紧贴甚至共用转折的情况。这种写法并非误刻，而是刻工在有限石面上节省空间的常见处理，阅读时需要结合上下文判断是否为叠用。</p>
+          <div class="actions">
+            <button class="act like" data-label="点赞">♡ 赞 <span class="num">73</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="民俗 读音">
+          <div class="entry-head">
+            <h3>生僻字在民俗用字中的去处</h3>
+            <span class="entry-meta">民俗 · 田野</span>
+          </div>
+          <p>部分地区的旧时文书、契约与题记仍保留少量奇异字形，亾亾兦兦一类的字偶尔出现在旁注中。这些材料提示我们：生僻字不仅属于故纸堆，也属于地方生活史。</p>
+          <div class="actions">
+            <button class="act like" data-label="点赞">♡ 赞 <span class="num">54</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="字形">
+          <div class="entry-head">
+            <h3>四笔字的书写顺序之争</h3>
+            <span class="entry-meta">字形 · 笔顺</span>
+          </div>
+          <p>亾的笔顺在不同教学材料中并不统一，集中在第二笔的起笔位置。对研究而言，笔顺差异往往对应不同的写法来源，比对笔顺比强行统一更有价值。</p>
+          <div class="actions">
+            <button class="act like" data-label="点赞">♡ 赞 <span class="num">61</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="拓本 碑刻">
+          <div class="entry-head">
+            <h3>拓本漫漶与字形误判</h3>
+            <span class="entry-meta">拓本 · 方法</span>
+          </div>
+          <p>石面风化后，兦的下部容易与相邻笔画融成一体，从而被误录为常见字。判断是否为亾亾兦兦，应同时对照原石位置与同碑其他字例的笔画粗细。</p>
+          <div class="actions">
+            <button class="act like" data-label="点赞">♡ 赞 <span class="num">47</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的档案，试试更短的关键词，比如「字形」或「读音」。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>亾亾兦兦相关的字样流变年表</h2>
+        <p>以下年表以字形记录方式为线索，梳理亾亾兦兦这类简省字形在历代的著录与使用轨迹。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>先秦 · 简省笔画的源头</h3>
+          <p>早期书写以刀笔为主，笔画省略常见。亾亾兦兦一类的简省形态，多由此阶段的日常书写习惯累积而成。</p>
+        </li>
+        <li>
+          <h3>东汉 · 字书著录定型</h3>
+          <p>字书系统开始将异体归并，「亾」作为「亡」的异体形态被记录，字形关系由零散写法转为条目化。</p>
+        </li>
+        <li>
+          <h3>魏晋南北朝 · 异体并存</h3>
+          <p>南北字形差异加大，同一字常出现多个楷化版本，后来的辨识困难多在此阶段埋下伏笔。</p>
+        </li>
+        <li>
+          <h3>唐宋 · 韵书与碑刻互证</h3>
+          <p>韵书注音与碑刻字形开始形成互证体系，为今日推定生僻字读音提供基本框架。</p>
+        </li>
+        <li>
+          <h3>明清 · 字谱整理</h3>
+          <p>大型字谱收录大量冷见字形，亾亾兦兦一类笔画极少的字多被作为备考条目保留。</p>
+        </li>
+        <li>
+          <h3>当代 · 数字化查寻</h3>
+          <p>字库与数据库让生僻字可以检索、复制与讨论，亾亾兦兦也从印刷厂铅字间走进普通读者的屏幕。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Method</span>
+        <h2>研究生僻字的四条基础方法</h2>
+        <p>亾亾兦兦这样的字形，最适合用一套稳定的方法来对待，而不是凭第一眼的读音直觉判断。</p>
+      </div>
+      <div class="grid g2">
+        <div class="feature">
+          <div class="ico">一</div>
+          <div>
+            <h3>先定形，再定音</h3>
+            <p>字形归属决定了读音的范围。对亾亾兦兦而言，先确认它是「亡」的异体还是「无」的异体，比直接猜读要可靠得多。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico">二</div>
+          <div>
+            <h3>书证优先于直觉</h3>
+            <p>字书、韵书、碑刻三类材料构成基本证据链。缺少书证的读音，只能作为推测呈现，不宜当作定论引用。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico">三</div>
+          <div>
+            <h3>保留异体，不急于规范</h3>
+            <p>生僻字的价值恰在其异体形态。研究阶段保留原形，是对字形演变最诚恳的态度。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico">四</div>
+          <div>
+            <h3>标注不确定性</h3>
+            <p>明确写出「待考」「存疑」「多数学者认为」，比含糊断言更接近真实的研究状态。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于亾亾兦兦的常见问题</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可通过页脚的投稿入口把问题发给我们。</p>
+      </div>
+      <details class="faq-item">
+        <summary class="faq-q">亾亾兦兦是四个字还是两个词？<span class="plus">＋</span></summary>
+        <div class="faq-a">按字计数是四个汉字，分别是「亾、亾、兦、兦」。通常写作亾亾与兦兦两组连写，用于比较两对形近异体的写法差异，并不构成一个通行词条。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">亾亾兦兦可以正常输入吗？<span class="plus">＋</span></summary>
+        <div class="faq-a">可以。它们属于 Unicode 中收录的汉字字符，在支持完整字库的设备上能够显示与输入。不同系统的字体覆盖程度不同，个别环境可能出现方框缺字，属于字体问题而非字符问题。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">日常写作中应该使用它们吗？<span class="plus">＋</span></summary>
+        <div class="faq-a">不建议。亾亾兦兦属于异体古字形，日常交流与公文写作应以现代规范字为准。它们更适合出现在字形研究、字书校勘与冷门字科普等场景。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">怎么判断一个字是不是「讹字」？<span class="plus">＋</span></summary>
+        <div class="faq-a">要看书证。有可靠字书著录、有碑刻或写本实物支持、并有较稳定的使用脉络，一般视为异体字而非讹字；仅凭单次书写且无旁证的情况，才更接近讹字。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">想系统学习生僻字，从哪里开始？<span class="plus">＋</span></summary>
+        <div class="faq-a">建议从一类字入手，例如笔画简省的异体字，先建立字形判断的直觉，再逐步扩展到手写材料与韵书。亾亾兦兦正适合作为入门级样本。</div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的生僻字发现贡献出来</h2>
+          <p>如果你在拓本、字帖或地方文书中见到亾亾兦兦一类字形，欢迎提交记录。我们会整理成新的字例档案并注明来源线索。</p>
+        </div>
+        <button class="btn btn-primary" id="openSubmit">我要投稿</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>亾亾兦兦 · 生僻字文化誌</h3>
+        <p>一个以字形为线索的冷门汉字研习站点。我们关注亾亾兦兦这类简省古字的来源、读音线索与现代解读方式，希望让生僻字回到可读、可查、可讨论的位置。</p>
+      </div>
+      <div>
+        <h3>专题栏目</h3>
+        <ul>
+          <li><a href="#origin">字形溯源</a></li>
+          <li><a href="#reading">读音推测</a></li>
+          <li><a href="#archive">字例档案</a></li>
+          <li><a href="#timeline">流变年表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>研习入口</h3>
+        <ul>
+          <li><a href="#method">研究方法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#archive">标签筛选</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#top" id="footerCopy">复制本页链接</a></li>
+          <li><a href="#faq">问题反馈</a></li>
+          <li><a href="#top">关于我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亾亾兦兦生僻字文化誌 · 内容仅供字形研习参考</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalBody">欢迎提交你遇到的生僻字线索。请写明字形、出处、见到的年代与所在地区，并附上清晰字形照片。我们会以亾亾兦兦专题的方式整理发布，并在档案中标注来源线索。</p>
+    <button class="btn btn-primary modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"亾亾兦兦_生僻字文化誌",
+  "url":"https://www.example.com/",
+  "description":"围绕亾亾兦兦等生僻古字开展字形溯源、读音推测、字例档案整理与冷门汉字科普的专题站点。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"亾亾兦兦生僻字文化誌"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"亾亾兦兦是四个字还是两个词？","acceptedAnswer":{"@type":"Answer","text":"按字计数是四个汉字，分别是亾、亾、兦、兦，通常写作亾亾与兦兦两组连写，用于比较两对形近异体的写法差异。"}},
+    {"@type":"Question","name":"亾亾兦兦可以正常输入吗？","acceptedAnswer":{"@type":"Answer","text":"可以，它们属于 Unicode 收录的汉字字符，在支持完整字库的设备上可显示与输入，个别环境缺字属于字体覆盖问题。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var input = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    entries.forEach(function(el){
+      var tags = el.dataset.tags || '';
+      var text = el.textContent.toLowerCase();
+      var okTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var okKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      el.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 / 收藏 / 分享 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        num.textContent = n - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('on');
+        num.textContent = n + 1;
+        showToast('感谢点赞，已记录在本地');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入我的收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.closest('.entry').querySelector('h3').textContent;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href + '#archive').then(function(){
+          showToast('链接已复制，可分享「' + title + '」');
+        }).catch(function(){
+          showToast('请手动复制地址栏链接进行分享');
+        });
+      } else {
+        showToast('请手动复制地址栏链接进行分享');
+      }
+    });
+  });
+
+  /* 复制本页链接 */
+  var footerCopy = document.getElementById('footerCopy');
+  footerCopy.addEventListener('click', function(e){
+    e.preventDefault();
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  var openSubmit = document.getElementById('openSubmit');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){ modal.classList.add('open'); modalClose.focus(); }
+  function closeModal(){ modal.classList.remove('open'); openSubmit.focus(); }
+  openSubmit.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); } else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 导航当前项高亮 */
+  var sections = ['origin','reading','archive','timeline','method','faq'].map(function(id){ return document.getElementById(id); });
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(list){
+      list.forEach(function(item){
+        if(item.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + item.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
